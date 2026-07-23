@@ -1,0 +1,22 @@
+schema: spec-driven
+
+context: |
+  Project: jobSearch — 自动化采集国内（含外企）互联网/软件开发岗位招聘信息
+  Target companies: 见 D:\projects\jobSearch\companies.md（100+ 家，按大厂/中型/外企/游戏/AI/金融/硬件分类）
+  Tech stack: Python 3.11+, httpx, selectolax, Playwright, pydantic v2, sqlmodel, SQLite (WAL), APScheduler
+  Domain: 招聘信息聚合；核心约束是发布日期的还原与软件开发岗过滤
+  Working dir: D:\projects\jobSearch (Windows 11, bash shell)
+  Language: 中文为主，代码注释/commit message 英文
+
+rules:
+  proposal:
+    - 必含 Why / What Changes / Impact / Open Decisions 四节
+    - 总长 ≤ 300 字 × 中英文混排
+  design:
+    - 必含 Goals / Non-Goals / Architecture / Key Decisions / Data Model / Risks
+  tasks:
+    - 按 Phase 分组，单任务 ≤ 2 小时
+    - 每个新 adapter 必须配 VCR.py fixture 测试
+  spec:
+    - 用 "系统 SHALL" 而非 "应该"
+    - 每个 Requirement 至少 2 个 Scenario

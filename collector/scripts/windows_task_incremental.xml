@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<!--
+  Windows Task Scheduler template — incremental runs every 4 hours for ATS platforms.
+
+  Why: Moka / 北森 / 飞书招聘 / Workday tenants update postings more frequently
+  than self-built career sites. Running just the platform adapters every 4 hours
+  catches new postings sooner without hammering self-built sites.
+
+  To import: see windows_task_daily.xml for general steps.
+
+  Placeholders:
+    {{PYTHON_PATH}}    e.g. C:\Users\ljy12\AppData\Local\Python\pythoncore-3.14-64\python.exe
+    {{WORKING_DIR}}    e.g. D:\projects\jobSearch\collector
+    {{USER}}           e.g. ljy12
+
+  Note: --adapter-type moka runs only Moka tenants. To cover multiple platforms,
+  duplicate this task per adapter type or extend run to accept a list.
+-->
+<Task xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task" Version="1.2">
+  <RegistrationInfo>
+    <Date>2025-07-20T00:00:00</Date>
+    <Author>{{USER}}</Author>
+    <Description>Job Posting Collector — incremental Moka run every 4 hours</Description>
+    <URI>\JobCollectorMokaIncremental</URI>
+  </RegistrationInfo>
+  <Triggers>
+    <CalendarTrigger>
+      <StartBoundary>2025-07-20T06:00:00</StartBoundary>
+      <Enabled>true</Enabled>
+      <ScheduleByDay>
+        <DaysInterval>1</DaysInterval>
+      </ScheduleByDay>
+      <Repetition>
+        <Interval>PT4H</Interval>
+        <Duration>P1D</Duration>
+        <StopAtDurationEnd>false</StopAtDurationEnd>
+      </Repetition>
+    </CalendarTrigger>
+  </Triggers>
+  <Principals>
+    <Principal id="Author">
+      <UserId>{{USER}}</UserId>
+      <LogonType>InteractiveToken</LogonType>
+      <RunLevel>LeastPrivilege</RunLevel>
+    </Principal>
+  </Principals>
+  <Settings>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
+    <AllowHardTerminate>true</AllowHardTerminate>
+    <StartWhenAvailable>true</StartWhenAvailable>
+    <RunOnlyIfNetworkAvailable>true</RunOnlyIfNetworkAvailable>
+    <AllowStartOnDemand>true</AllowStartOnDemand>
+    <Enabled>true</Enabled>
+    <Hidden>false</Hidden>
+    <RunOnlyIfIdle>false</RunOnlyIfIdle>
+    <WakeToRun>false</WakeToRun>
+    <ExecutionTimeLimit>PT30M</ExecutionTimeLimit>
+    <Priority>7</Priority>
+  </Settings>
+  <Actions Context="Author">
+    <Exec>
+      <Command>{{PYTHON_PATH}}</Command>
+      <Arguments>-m collector.cli run --all --city 北京 --adapter-type moka</Arguments>
+      <WorkingDirectory>{{WORKING_DIR}}</WorkingDirectory>
+    </Exec>
+  </Actions>
+</Task>

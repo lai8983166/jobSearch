@@ -1,0 +1,2229 @@
+- name: 阿里巴巴
+  category: 大厂
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 北京
+  - 上海
+  - 深圳
+  - 成都
+  - 广州
+  - 南京
+  - 武汉
+  - 西安
+  careers_url: https://talent.alibaba.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 腾讯
+  category: 大厂
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 北京
+  - 上海
+  - 成都
+  - 广州
+  - 武汉
+  careers_url: https://careers.tencent.com/
+  adapter_type: tencent
+  adapter_config:
+    language: zh-cn
+  enabled: true
+- name: 字节跳动
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 杭州
+  - 成都
+  - 武汉
+  - 新加坡
+  careers_url: https://jobs.bytedance.com/experienced/position
+  adapter_type: bytedance
+  adapter_config:
+    page_size: 20
+  enabled: true
+- name: 百度
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 广州
+  careers_url: https://talent.baidu.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 美团
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 成都
+  - 深圳
+  careers_url: https://zhaopin.meituan.com/web/social
+  adapter_type: meituan
+  adapter_config:
+    page_size: 20
+  enabled: true
+- name: 京东
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 成都
+  - 武汉
+  - 宿迁
+  - 深圳
+  careers_url: https://zhaopin.jd.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 拼多多
+  category: 大厂
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://careers.pinduoduo.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 网易
+  category: 大厂
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 广州
+  - 北京
+  - 上海
+  careers_url: https://hr.163.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 滴滴出行
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 杭州
+  - 成都
+  careers_url: https://talent.didiglobal.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 携程
+  category: 大厂
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 南京
+  careers_url: https://job.ctrip.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 小米
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 武汉
+  - 上海
+  - 深圳
+  - 南京
+  careers_url: https://xiaomi.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: xiaomi
+  enabled: true
+- name: 华为
+  category: 大厂
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 东莞
+  - 北京
+  - 上海
+  - 西安
+  - 成都
+  - 南京
+  - 武汉
+  - 杭州
+  - 苏州
+  careers_url: https://career.huawei.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 蚂蚁集团
+  category: 大厂
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 北京
+  - 上海
+  careers_url: https://talent.antgroup.com/off-campus
+  adapter_type: antgroup
+  adapter_config:
+    page_size: 20
+  enabled: true
+- name: 快手
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://zhaopin.kuaishou.cn/
+  adapter_type: spa
+  adapter_config:
+    requires_js: true
+  enabled: true
+- name: B站
+  category: 大厂
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 武汉
+  - 合肥
+  careers_url: https://jobs.bilibili.com/social/positions
+  adapter_type: bilibili
+  adapter_config:
+    page_size: 20
+  enabled: true
+- name: 微博
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 杭州
+  careers_url: null
+  adapter_type: moka
+  adapter_config: {}
+  enabled: true
+- name: 360 集团
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 广州
+  careers_url: null
+  adapter_type: spa
+  adapter_config: {}
+  enabled: true
+- name: 搜狐
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 天津
+  careers_url: https://careers.sohu.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 京东科技（原数科）
+  category: 大厂
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 成都
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 苏宁易购
+  category: 大厂
+  hq_city: 南京
+  cities:
+  - 南京
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 小红书
+  category: 中型
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 武汉
+  careers_url: https://job.xiaohongshu.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 知乎
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: https://app.mokahr.com/apply/zhihu
+  adapter_type: moka
+  adapter_config:
+    slug: zhihu
+  enabled: true
+- name: 58 同城
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://app.mokahr.com/apply/58
+  adapter_type: moka
+  adapter_config:
+    slug: '58'
+  enabled: true
+- name: 饿了么（阿里旗下）
+  category: 中型
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: BOSS 直聘
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: spa
+  adapter_config: {}
+  enabled: true
+- name: 猎聘
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 满帮集团
+  category: 中型
+  hq_city: 贵阳/南京
+  cities:
+  - 贵阳/南京
+  - 上海
+  - 成都
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 货拉拉
+  category: 中型
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 贝壳找房
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: moka
+  adapter_config: {}
+  enabled: true
+- name: 同程旅行
+  category: 中型
+  hq_city: 苏州
+  cities:
+  - 苏州
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 途虎养车
+  category: 中型
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 完美日记/逸仙电商
+  category: 中型
+  hq_city: 广州
+  cities:
+  - 广州
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 商汤
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 杭州
+  careers_url: https://app.mokahr.com/apply/sensetime
+  adapter_type: moka
+  adapter_config:
+    slug: sensetime
+  enabled: true
+- name: 旷视
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 成都
+  - 上海
+  careers_url: null
+  adapter_type: moka
+  adapter_config: {}
+  enabled: true
+- name: 依图科技
+  category: 中型
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 云从科技
+  category: 中型
+  hq_city: 重庆
+  cities:
+  - 重庆
+  - 北京
+  - 上海
+  - 广州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 第四范式 4Paradigm
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: https://app.mokahr.com/apply/4paradigm
+  adapter_type: moka
+  adapter_config:
+    slug: 4paradigm
+  enabled: true
+- name: 寒武纪
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 地平线
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 南京
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 出门问问
+  category: 中型
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 思必驰
+  category: 中型
+  hq_city: 苏州
+  cities:
+  - 苏州
+  - 北京
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 米哈游
+  category: 游戏
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://ats.openout.mihoyo.com/ats-portal/v1/job/list
+  adapter_type: mihoyo
+  adapter_config:
+    channel_id: 1
+    hire_type: 0
+  enabled: false
+- name: 莉莉丝
+  category: 游戏
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://lilithgames.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: lilithgames
+  enabled: false
+- name: 叠纸游戏
+  category: 游戏
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://papergames.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: papergames
+  enabled: false
+- name: 鹰角网络
+  category: 游戏
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://hypergryph.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: hypergryph
+  enabled: false
+- name: 完美世界
+  category: 游戏
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 成都
+  careers_url: null
+  adapter_type: moka
+  adapter_config: {}
+  enabled: true
+- name: 巨人网络
+  category: 游戏
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 三七互娱 37Interactive
+  category: 游戏
+  hq_city: 上海
+  cities:
+  - 上海
+  - 广州
+  - 武汉
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 网易游戏
+  category: 游戏
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 广州
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 西山居（金山）
+  category: 游戏
+  hq_city: 珠海
+  cities:
+  - 珠海
+  - 北京
+  - 武汉
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 网龙
+  category: 游戏
+  hq_city: 福州
+  cities:
+  - 福州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 完美世界/祖龙
+  category: 游戏
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 朝夕光年（字节游戏）
+  category: 游戏
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 智谱
+  category: AI
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 月之暗面
+  category: AI
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: https://moonshot.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: moonshot
+  enabled: true
+- name: 百川智能
+  category: AI
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: https://baichuan.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: baichuan
+  enabled: true
+- name: MiniMax 名字科技
+  category: AI
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 零一万物 01.AI
+  category: AI
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: https://01ai.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: 01ai
+  enabled: true
+- name: 阶跃星辰
+  category: AI
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: DeepSeek 深度求索
+  category: AI
+  hq_city: 杭州
+  cities:
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 面壁智能
+  category: AI
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 微软
+  category: 外企
+  hq_city: 北京/苏州
+  cities:
+  - 北京/苏州
+  - 上海
+  - 深圳
+  - 无锡
+  careers_url: https://careers.microsoft.com/
+  adapter_type: microsoft
+  adapter_config: {}
+  enabled: false
+- name: 苹果
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 深圳
+  - 苏州
+  careers_url: https://jobs.apple.com/en-us/search?location=china
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 亚马逊 Amazon（AWS）
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://www.amazon.jobs/en/locations/beijing-china
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 谷歌
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: https://www.google.com/about/careers/applications/locations/beijing-china
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 思科
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 杭州
+  - 苏州
+  - 合肥
+  - 深圳
+  careers_url: https://jobs.cisco.com/jobs/SearchJobs
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 甲骨文
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 苏州
+  - 大连
+  careers_url: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: IBM
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 大连
+  careers_url: https://www.ibm.com/careers/search?field_category=Technology
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 英特尔
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://intel.wd1.myworkdayjobs.com/External
+  adapter_type: workday
+  adapter_config:
+    tenant: intel
+    app: External
+    base_domain: intel.wd1.myworkdayjobs.com
+  enabled: true
+- name: 高通
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://qualcomm.wd5.myworkdayjobs.com/External
+  adapter_type: workday
+  adapter_config:
+    tenant: qualcomm
+    app: External
+    base_domain: qualcomm.wd5.myworkdayjobs.com
+  enabled: true
+- name: 英伟达
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+  adapter_type: workday
+  adapter_config:
+    tenant: nvidia
+    app: NVIDIAExternalCareerSite
+    base_domain: nvidia.wd5.myworkdayjobs.com
+  enabled: true
+- name: VMware（博通）
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: https://www.broadcom.com/company/careers
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 惠普
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 大连
+  careers_url: https://www.sony.com/en/SonyInfo/Careers/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 戴尔
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 厦门
+  careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers
+  adapter_type: workday
+  adapter_config:
+    tenant: sec
+    app: Samsung_Careers
+    base_domain: sec.wd3.myworkdayjobs.com
+  enabled: true
+- name: Meta
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: https://www.metacareers.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: PayPal
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: https://careers.pypl.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: eBay
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  - 深圳
+  careers_url: https://ebay.wd5.myworkdayjobs.com/apply
+  adapter_type: workday
+  adapter_config:
+    tenant: ebay
+    app: apply
+    base_domain: ebay.wd5.myworkdayjobs.com
+  enabled: true
+- name: Booking
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://careers.booking.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: MongoDB
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: https://www.mongodb.com/careers
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: Stripe
+  category: 外企
+  hq_city: —
+  cities:
+  - 上海
+  - 远程
+  careers_url: https://stripe.com/jobs
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: Red Hat 红帽
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://careers.redhat.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 摩托罗拉
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 南京
+  - 天津
+  - 成都
+  - 杭州
+  careers_url: https://www.motorolasolutions.com/en_us/about/careers.html
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 西门子（德企）
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 南京
+  careers_url: https://www.ericsson.com/en/careers
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: SAP（德企）
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 深圳
+  careers_url: https://jobs.sap.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 爱立信（瑞典）
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 广州
+  - 大连
+  careers_url: https://careers.dyson.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 三星（韩企）
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 南京
+  - 西安
+  - 成都
+  careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers
+  adapter_type: workday
+  adapter_config:
+    tenant: sec
+    app: Samsung_Careers
+    base_domain: sec.wd3.myworkdayjobs.com
+  enabled: true
+- name: Shopee（新加坡）
+  category: 外企
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  - 北京
+  careers_url: https://careers.shopee.sg/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: TikTok（字节海外）
+  category: 外企
+  hq_city: 北京/新加坡
+  cities:
+  - 北京/新加坡
+  - 上海
+  - 深圳
+  careers_url: https://careers.tiktok.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: Grab（新加坡）
+  category: 外企
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: https://www.grab.careers/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: LINE（日企）
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://linecorp.com/en/careers/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: Mercari（日企）
+  category: 外企
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: https://careers.mercari.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: Epic Games（美）
+  category: 外企
+  hq_city: —
+  cities:
+  - 上海
+  careers_url: https://www.epicgames.com/site/en-US/careers
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 中兴通讯
+  category: 硬件
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 南京
+  - 上海
+  - 西安
+  careers_url: https://job.zte.com.cn/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: OPPO
+  category: 硬件
+  hq_city: 东莞
+  cities:
+  - 东莞
+  - 深圳
+  - 北京
+  - 上海
+  - 南京
+  - 杭州
+  careers_url: https://careers.oppo.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: vivo
+  category: 硬件
+  hq_city: 东莞
+  cities:
+  - 东莞
+  - 深圳
+  - 南京
+  - 北京
+  - 杭州
+  careers_url: https://hr.vivo.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 传音控股
+  category: 硬件
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 大疆创新
+  category: 硬件
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  - 北京
+  - 西安
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 海康威视
+  category: 硬件
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 武汉
+  - 重庆
+  - 北京
+  - 蒙特利尔
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 浙江大华
+  category: 硬件
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 科大讯飞
+  category: 硬件
+  hq_city: 合肥
+  cities:
+  - 合肥
+  - 北京
+  - 广州
+  - 上海
+  careers_url: https://campus.iflytek.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 京东方
+  category: 硬件
+  hq_city: 北京
+  cities:
+  - 北京
+  - 合肥
+  - 成都
+  - 鄂尔多斯
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 联想
+  category: 硬件
+  hq_city: 北京
+  cities:
+  - 北京
+  - 深圳
+  - 上海
+  - 武汉
+  - 合肥
+  careers_url: https://jobs.lenovo.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 紫光展锐
+  category: 硬件
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 南京
+  - 厦门
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 长江存储
+  category: 硬件
+  hq_city: 武汉
+  cities:
+  - 武汉
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 中芯国际
+  category: 硬件
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  - 深圳
+  - 天津
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 韦尔股份 / 豪威
+  category: 硬件
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 兆易创新
+  category: 硬件
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 苏州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 海光信息
+  category: 硬件
+  hq_city: 天津
+  cities:
+  - 天津
+  - 北京
+  - 上海
+  - 苏州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 海尔
+  category: 硬件
+  hq_city: 青岛
+  cities:
+  - 青岛
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 美的
+  category: 硬件
+  hq_city: 佛山
+  cities:
+  - 佛山
+  - 深圳
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 格力
+  category: 硬件
+  hq_city: 珠海
+  cities:
+  - 珠海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: TCL
+  category: 硬件
+  hq_city: 惠州
+  cities:
+  - 惠州
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 海信
+  category: 硬件
+  hq_city: 青岛
+  cities:
+  - 青岛
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 比亚迪
+  category: 汽车
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 西安
+  - 上海
+  - 长沙
+  - 常州
+  careers_url: https://job.byd.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 蔚来
+  category: 汽车
+  hq_city: 上海
+  cities:
+  - 上海
+  - 合肥
+  - 北京
+  careers_url: https://nio.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: nio
+  enabled: true
+- name: 理想汽车
+  category: 汽车
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 常州
+  careers_url: https://app.mokahr.com/apply/lixiang
+  adapter_type: moka
+  adapter_config:
+    slug: lixiang
+  enabled: true
+- name: 小鹏
+  category: 汽车
+  hq_city: 广州
+  cities:
+  - 广州
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 极氪
+  category: 汽车
+  hq_city: 宁波
+  cities:
+  - 宁波
+  - 杭州
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 集度 / 极越 JIDU
+  category: 汽车
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 赛力斯 / 问界 AITO
+  category: 汽车
+  hq_city: 重庆
+  cities:
+  - 重庆
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 零跑
+  category: 汽车
+  hq_city: 杭州
+  cities:
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 哪吒
+  category: 汽车
+  hq_city: 桐乡
+  cities:
+  - 桐乡
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 上汽（智己/飞凡）
+  category: 汽车
+  hq_city: 上海
+  cities:
+  - 上海
+  - 南京
+  - 郑州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 广汽埃安
+  category: 汽车
+  hq_city: 广州
+  cities:
+  - 广州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 吉利
+  category: 汽车
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 宁波
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 长城
+  category: 汽车
+  hq_city: 保定
+  cities:
+  - 保定
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 小马智行
+  category: 汽车
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 广州
+  - 深圳
+  careers_url: https://pony.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: pony
+  enabled: true
+- name: 文远知行
+  category: 汽车
+  hq_city: 广州
+  cities:
+  - 广州
+  - 北京
+  - 上海
+  careers_url: https://weride.jobs.feishu.cn/
+  adapter_type: feishu_recruit
+  adapter_config:
+    slug: weride
+  enabled: true
+- name: 元戎启行
+  category: 汽车
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: Momenta 初速度
+  category: 汽车
+  hq_city: 苏州
+  cities:
+  - 苏州
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 轻舟智航
+  category: 汽车
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 苏州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 毫末智行
+  category: 汽车
+  hq_city: 保定
+  cities:
+  - 保定
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 中国平安
+  category: 金融
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 招商银行（招银云创）
+  category: 金融
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 微众银行
+  category: 金融
+  hq_city: 深圳
+  cities:
+  - 深圳
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 网商银行
+  category: 金融
+  hq_city: 杭州
+  cities:
+  - 杭州
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 度小满
+  category: 金融
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: https://duxiaoman.iyunjob.com/
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: true
+- name: 金融壹账通
+  category: 金融
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 陆金所
+  category: 金融
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 中国银联
+  category: 金融
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: true
+- name: 工行 / 农行 / 中行 / 建行 软开中心
+  category: 金融
+  hq_city: 北京、上海
+  cities:
+  - 北京、上海
+  - 上海
+  - 深圳
+  - 成都
+  - 西安
+  - 珠海
+  - 合肥
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 兴业银行
+  category: 金融
+  hq_city: 福州
+  cities:
+  - 福州
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 浦发银行
+  category: 金融
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 中信银行
+  category: 金融
+  hq_city: 北京
+  cities:
+  - 北京
+  - 深圳
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: true
+- name: 众安保险
+  category: 金融
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 泰康保险
+  category: 金融
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: true
+- name: 东方财富
+  category: 金融
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 同花顺
+  category: 金融
+  hq_city: 杭州
+  cities:
+  - 杭州
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 万得
+  category: 金融
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: beisen
+  adapter_config: {}
+  enabled: false
+- name: 用友
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 厦门
+  careers_url: https://careers.yonyou.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 金蝶
+  category: 企服
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 飞书 Lark（字节）
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: https://jobs.bytedance.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 钉钉 DingTalk（阿里）
+  category: 企服
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 北京
+  careers_url: https://talent.alibaba.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 企业微信 WeCom（腾讯）
+  category: 企服
+  hq_city: 深圳
+  cities:
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 有赞
+  category: 企服
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 微盟
+  category: 企服
+  hq_city: 上海
+  cities:
+  - 上海
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 明源云
+  category: 企服
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 北森
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 销售易
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 神策数据
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 帆软
+  category: 企服
+  hq_city: 南京
+  cities:
+  - 南京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 金山办公
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 武汉
+  - 广州
+  - 珠海
+  careers_url: https://join.wps.cn/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 金山软件
+  category: 企服
+  hq_city: 珠海
+  cities:
+  - 珠海
+  - 北京
+  - 成都
+  - 武汉
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: WPS
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 武汉
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 中科创达
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 南京
+  - 成都
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 启明星辰
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 中软国际
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 西安
+  - 大连
+  - 武汉
+  - 成都
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 东软
+  category: 企服
+  hq_city: 沈阳
+  cities:
+  - 沈阳
+  - 大连
+  - 北京
+  - 上海
+  - 南京
+  - 成都
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 文思海辉
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 大连
+  - 深圳
+  - 无锡
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 软通动力
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  - 南京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 神州数码
+  category: 企服
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 浪潮
+  category: 企服
+  hq_city: 济南
+  cities:
+  - 济南
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 润和软件
+  category: 企服
+  hq_city: 南京
+  cities:
+  - 南京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: SHEIN 希音
+  category: 电商
+  hq_city: 广州
+  cities:
+  - 广州
+  - 深圳
+  - 上海
+  - 新加坡
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 安克创新
+  category: 电商
+  hq_city: 长沙
+  cities:
+  - 长沙
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 致欧科技
+  category: 电商
+  hq_city: 郑州
+  cities:
+  - 郑州
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 赛维时代
+  category: 电商
+  hq_city: 深圳
+  cities:
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: PatPat
+  category: 电商
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 旧金山
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 谷仓海外仓
+  category: 电商
+  hq_city: 深圳
+  cities:
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: AliExpress 速卖通（阿里）
+  category: 电商
+  hq_city: 杭州
+  cities:
+  - 杭州
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: Lazada（阿里）
+  category: 电商
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 杭州
+  - 新加坡
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: TikTok
+  category: 电商
+  hq_city: 深圳/新加坡
+  cities:
+  - 深圳/新加坡
+  - 上海
+  - 北京
+  careers_url: https://careers.tiktok.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: Shopee（冬海）
+  category: 电商
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 唯品会
+  category: 电商
+  hq_city: 广州
+  cities:
+  - 广州
+  careers_url: https://recruitment.vip.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 速卖通
+  category: 电商
+  hq_city: 杭州
+  cities:
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 跨境通
+  category: 电商
+  hq_city: 太原
+  cities:
+  - 太原
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 子不语
+  category: 电商
+  hq_city: 杭州
+  cities:
+  - 杭州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 顺丰
+  category: 物流
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 北京
+  - 上海
+  careers_url: https://hr.sf-express.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 京东物流
+  category: 物流
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 武汉
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 圆通 / 中通 / 申通 / 韵达
+  category: 物流
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 满帮
+  category: 物流
+  hq_city: 贵阳/南京
+  cities:
+  - 贵阳/南京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 滴滴
+  category: 物流
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  - 杭州
+  careers_url: https://talent.didiglobal.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 哈啰出行
+  category: 物流
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 美团配送
+  category: 物流
+  hq_city: 北京
+  cities:
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 携程（出行）
+  category: 物流
+  hq_city: 上海
+  cities:
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 高德（阿里）
+  category: 物流
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: https://talent.alibaba.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 百度地图
+  category: 物流
+  hq_city: 北京
+  cities:
+  - 北京
+  careers_url: https://talent.baidu.com/
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 海思半导体 HiSilicon（华为）
+  category: 硬件
+  hq_city: 深圳
+  cities:
+  - 深圳
+  - 上海
+  - 北京
+  - 成都
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 黑芝麻智能
+  category: 硬件
+  hq_city: 武汉
+  cities:
+  - 武汉
+  - 上海
+  - 苏州
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false
+- name: 爱芯元智
+  category: 硬件
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 后摩智能
+  category: 硬件
+  hq_city: 南京
+  cities:
+  - 南京
+  - 北京
+  - 上海
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 燧原科技
+  category: 硬件
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 壁仞科技
+  category: 硬件
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 天数智芯
+  category: 硬件
+  hq_city: 上海
+  cities:
+  - 上海
+  - 北京
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: true
+- name: 灵明光子
+  category: 硬件
+  hq_city: 深圳
+  cities:
+  - 深圳
+  careers_url: null
+  adapter_type: self_built
+  adapter_config: {}
+  enabled: false

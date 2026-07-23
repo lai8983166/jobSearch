@@ -1,0 +1,69 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "job-posting-collector"
+version = "0.1.0"
+description = "Automated collector for software-dev job postings from target companies' career sites"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx[http2]>=0.27",
+    "selectolax>=0.3.21",
+    "playwright>=1.45",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "sqlmodel>=0.0.21",
+    "alembic>=1.13",
+    "apscheduler>=3.10",
+    "structlog>=24.2",
+    "tenacity>=8.4",
+    "typer>=0.12",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "vcrpy>=6.0",
+    "ruff>=0.5",
+    "black>=24.4",
+]
+dashboard = [
+    "streamlit>=1.30",
+    "pandas>=2.2",
+    "altair>=5.0",
+]
+
+[project.scripts]
+collector = "collector.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/collector"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "C4", "SIM", "TID"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B011"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["src"]
+
+[tool.collector]
+data_dir = "data"
+db_path = "data/jobs.db"
+logs_dir = "data/logs"

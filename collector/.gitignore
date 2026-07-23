@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Data
+data/jobs.db
+data/jobs.db-*
+data/logs/*.jsonl
+data/exports/
+
+# Playwright
+.playwright-browsers/
+
+# VCR
+tests/fixtures/vcr/*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
